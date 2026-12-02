@@ -1,0 +1,261 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1796210373466,10023,HTTP Request,Non HTTP response code: java.net.NoRouteToHostException,Non HTTP response message: No route to host,Thread Group 1-1,text,false,,2427,0,4,4,https://lpnu.ua:8888/,0,0,10023
+1796210383491,557,1. Головна сторінка (Львівська політехніка),200,OK,Thread Group 1-1,text,true,,30768,537,4,4,https://lpnu.ua/lvivska-politekhnika,553,0,207
+1796210383490,557,Transaction Controller,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,30768,537,4,4,null,553,2,207
+1796210384049,481,2. Перехід на сторінку інституту (ІМФН),200,OK,Thread Group 1-1,text,true,,32893,503,4,4,https://lpnu.ua/imfn,476,0,0
+1796210384049,481,Transaction Controller,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,32893,503,4,4,null,476,0,0
+1796210374678,10004,HTTP Request,Non HTTP response code: java.net.NoRouteToHostException,Non HTTP response message: No route to host,Thread Group 1-2,text,false,,2427,0,4,4,https://lpnu.ua:8888/,0,0,10004
+1796210384531,822,3. Перехід у розділ «Освітні програми»,200,OK,Thread Group 1-1,text,true,,28790,510,4,4,https://lpnu.ua/osvita/pro-osvitni-programy,820,0,0
+1796210384530,822,Transaction Controller,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,28790,510,4,4,null,820,1,0
+1796210385354,102,4. Вибір першого (бакалаврського) рівня вищої освіти,200,OK,Thread Group 1-1,text,true,,55746,563,4,4,https://lpnu.ua/osvita/pro-osvitni-programy/pershyi-riven-vyshchoi-osvity,88,0,0
+1796210385353,102,Transaction Controller,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,55746,563,4,4,null,88,1,0
+1796210384683,1243,1. Головна сторінка (Львівська політехніка),200,OK,Thread Group 1-2,text,true,,30773,537,4,4,https://lpnu.ua/lvivska-politekhnika,1240,0,36
+1796210384682,1243,Transaction Controller,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-2,,true,,30773,537,4,4,null,1240,1,36
+1796210375925,10003,HTTP Request,Non HTTP response code: java.net.NoRouteToHostException,Non HTTP response message: No route to host,Thread Group 1-3,text,false,,2427,0,4,4,https://lpnu.ua:8888/,0,0,10003
+1796210385929,112,1. Головна сторінка (Львівська політехніка),200,OK,Thread Group 1-3,text,true,,30767,537,4,4,https://lpnu.ua/lvivska-politekhnika,110,0,35
+1796210385929,112,Transaction Controller,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-3,,true,,30767,537,4,4,null,110,1,35
+1796210386042,75,2. Перехід на сторінку інституту (ІМФН),200,OK,Thread Group 1-3,text,true,,32875,503,4,4,https://lpnu.ua/imfn,72,0,0
+1796210386042,75,Transaction Controller,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-3,,true,,32875,503,4,4,null,72,0,0
+1796210385456,1013,5. Перехід у розділ «Наука»,200,OK,Thread Group 1-1,text,true,,30926,541,4,4,https://lpnu.ua/nauka,1011,0,0
+1796210385456,1013,Transaction Controller,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,30926,541,4,4,null,1011,0,0
+1796210386469,296,6. Відкриття сторінки «Наука у Львівській політехніці»,200,OK,Thread Group 1-1,text,true,,30273,520,4,4,https://lpnu.ua/nauka/nauka-u-lvivskii-politekhnitsi,294,0,0
+1796210386469,296,Transaction Controller,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,30273,520,4,4,null,294,0,0
+1796210385926,1054,2. Перехід на сторінку інституту (ІМФН),200,OK,Thread Group 1-2,text,true,,32893,503,4,4,https://lpnu.ua/imfn,1050,0,0
+1796210385926,1054,Transaction Controller,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-2,,true,,32893,503,4,4,null,1050,0,0
+1796210386117,1003,3. Перехід у розділ «Освітні програми»,200,OK,Thread Group 1-3,text,true,,28790,510,4,4,https://lpnu.ua/osvita/pro-osvitni-programy,1001,0,0
+1796210386117,1003,Transaction Controller,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-3,,true,,28790,510,4,4,null,1001,0,0
+1796210377170,10003,HTTP Request,Non HTTP response code: java.net.NoRouteToHostException,Non HTTP response message: No route to host,Thread Group 1-4,text,false,,2427,0,4,4,https://lpnu.ua:8888/,0,0,10003
+1796210387120,296,4. Вибір першого (бакалаврського) рівня вищої освіти,200,OK,Thread Group 1-3,text,true,,55674,563,4,4,https://lpnu.ua/osvita/pro-osvitni-programy/pershyi-riven-vyshchoi-osvity,294,0,0
+1796210387120,296,Transaction Controller,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-3,,true,,55674,563,4,4,null,294,1,0
+1796210387174,714,1. Головна сторінка (Львівська політехніка),200,OK,Thread Group 1-4,text,true,,30769,537,4,4,https://lpnu.ua/lvivska-politekhnika,711,0,38
+1796210387174,714,Transaction Controller,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-4,,true,,30769,537,4,4,null,711,0,38
+1796210386980,921,3. Перехід у розділ «Освітні програми»,200,OK,Thread Group 1-2,text,true,,28790,510,4,4,https://lpnu.ua/osvita/pro-osvitni-programy,920,0,0
+1796210386980,921,Transaction Controller,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-2,,true,,28790,510,4,4,null,920,0,0
+1796210387901,93,4. Вибір першого (бакалаврського) рівня вищої освіти,200,OK,Thread Group 1-2,text,true,,55737,563,4,4,https://lpnu.ua/osvita/pro-osvitni-programy/pershyi-riven-vyshchoi-osvity,79,0,0
+1796210387901,93,Transaction Controller,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-2,,true,,55737,563,4,4,null,79,0,0
+1796210387417,779,5. Перехід у розділ «Наука»,200,OK,Thread Group 1-3,text,true,,30924,541,4,4,https://lpnu.ua/nauka,776,0,0
+1796210387417,779,Transaction Controller,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-3,,true,,30924,541,4,4,null,776,0,0
+1796210387888,424,2. Перехід на сторінку інституту (ІМФН),200,OK,Thread Group 1-4,text,true,,32891,503,4,4,https://lpnu.ua/imfn,422,0,0
+1796210387888,424,Transaction Controller,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-4,,true,,32891,503,4,4,null,422,0,0
+1796210388312,73,3. Перехід у розділ «Освітні програми»,200,OK,Thread Group 1-4,text,true,,28789,510,4,4,https://lpnu.ua/osvita/pro-osvitni-programy,72,0,0
+1796210388312,73,Transaction Controller,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-4,,true,,28789,510,4,4,null,72,0,0
+1796210387995,1143,5. Перехід у розділ «Наука»,200,OK,Thread Group 1-2,text,true,,30921,541,4,4,https://lpnu.ua/nauka,1141,0,0
+1796210387994,1143,Transaction Controller,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-2,,true,,30921,541,4,4,null,1141,1,0
+1796210389138,228,6. Відкриття сторінки «Наука у Львівській політехніці»,200,OK,Thread Group 1-2,text,true,,30275,520,4,4,https://lpnu.ua/nauka/nauka-u-lvivskii-politekhnitsi,226,0,0
+1796210389138,228,Transaction Controller,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-2,,true,,30275,520,4,4,null,226,1,0
+1796210388385,1077,4. Вибір першого (бакалаврського) рівня вищої освіти,200,OK,Thread Group 1-4,text,true,,55672,563,4,4,https://lpnu.ua/osvita/pro-osvitni-programy/pershyi-riven-vyshchoi-osvity,1073,0,0
+1796210388385,1077,Transaction Controller,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-4,,true,,55672,563,4,4,null,1073,0,0
+1796210389462,318,5. Перехід у розділ «Наука»,200,OK,Thread Group 1-4,text,true,,30924,541,4,4,https://lpnu.ua/nauka,318,0,0
+1796210389462,318,Transaction Controller,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-4,,true,,30924,541,4,4,null,318,1,0
+1796210388196,2265,6. Відкриття сторінки «Наука у Львівській політехніці»,200,OK,Thread Group 1-3,text,true,,30274,520,4,4,https://lpnu.ua/nauka/nauka-u-lvivskii-politekhnitsi,2264,0,0
+1796210388196,2265,Transaction Controller,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-3,,true,,30274,520,4,4,null,2264,0,0
+1796210389781,680,6. Відкриття сторінки «Наука у Львівській політехніці»,200,OK,Thread Group 1-4,text,true,,30275,520,4,4,https://lpnu.ua/nauka/nauka-u-lvivskii-politekhnitsi,679,0,0
+1796210389781,680,Transaction Controller,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-4,,true,,30275,520,4,4,null,679,0,0
+1796210386765,10004,HTTP Request,Non HTTP response code: java.net.NoRouteToHostException,Non HTTP response message: No route to host,Thread Group 1-1,text,false,,2427,0,4,4,https://lpnu.ua:8888/,0,0,10004
+1796210396769,253,1. Головна сторінка (Львівська політехніка),200,OK,Thread Group 1-1,text,true,,30770,537,4,4,https://lpnu.ua/lvivska-politekhnika,251,0,0
+1796210396769,253,Transaction Controller,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,30770,537,4,4,null,251,1,0
+1796210397023,362,2. Перехід на сторінку інституту (ІМФН),200,OK,Thread Group 1-1,text,true,,32890,503,4,4,https://lpnu.ua/imfn,361,0,0
+1796210397023,362,Transaction Controller,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,32890,503,4,4,null,361,0,0
+1796210397385,997,3. Перехід у розділ «Освітні програми»,200,OK,Thread Group 1-1,text,true,,28792,510,4,4,https://lpnu.ua/osvita/pro-osvitni-programy,995,0,0
+1796210397385,997,Transaction Controller,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,28792,510,4,4,null,995,0,0
+1796210398383,383,4. Вибір першого (бакалаврського) рівня вищої освіти,200,OK,Thread Group 1-1,text,true,,55661,563,4,4,https://lpnu.ua/osvita/pro-osvitni-programy/pershyi-riven-vyshchoi-osvity,378,0,0
+1796210398383,383,Transaction Controller,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,55661,563,4,4,null,378,0,0
+1796210389367,10003,HTTP Request,Non HTTP response code: java.net.NoRouteToHostException,Non HTTP response message: No route to host,Thread Group 1-2,text,false,,2427,0,4,4,https://lpnu.ua:8888/,0,0,10003
+1796210399371,68,1. Головна сторінка (Львівська політехніка),200,OK,Thread Group 1-2,text,true,,30767,537,4,4,https://lpnu.ua/lvivska-politekhnika,68,0,0
+1796210399371,68,Transaction Controller,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-2,,true,,30767,537,4,4,null,68,0,0
+1796210398766,678,5. Перехід у розділ «Наука»,200,OK,Thread Group 1-1,text,true,,30919,541,4,4,https://lpnu.ua/nauka,675,0,0
+1796210398766,678,Transaction Controller,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,30919,541,4,4,null,675,0,0
+1796210390461,10004,HTTP Request,Non HTTP response code: java.net.NoRouteToHostException,Non HTTP response message: No route to host,Thread Group 1-3,text,false,,2427,0,4,4,https://lpnu.ua:8888/,0,0,10003
+1796210390461,10004,HTTP Request,Non HTTP response code: java.net.NoRouteToHostException,Non HTTP response message: No route to host,Thread Group 1-4,text,false,,2427,0,4,4,https://lpnu.ua:8888/,0,0,10003
+1796210399439,1036,2. Перехід на сторінку інституту (ІМФН),200,OK,Thread Group 1-2,text,true,,32898,503,4,4,https://lpnu.ua/imfn,1036,0,0
+1796210399439,1036,Transaction Controller,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-2,,true,,32898,503,4,4,null,1036,0,0
+1796210399444,1051,6. Відкриття сторінки «Наука у Львівській політехніці»,200,OK,Thread Group 1-1,text,true,,30267,520,4,4,https://lpnu.ua/nauka/nauka-u-lvivskii-politekhnitsi,1051,0,0
+1796210399444,1051,Transaction Controller,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,30267,520,4,4,null,1051,0,0
+1796210400465,102,1. Головна сторінка (Львівська політехніка),200,OK,Thread Group 1-4,text,true,,30766,537,4,4,https://lpnu.ua/lvivska-politekhnika,102,0,0
+1796210400465,102,Transaction Controller,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-4,,true,,30766,537,4,4,null,102,0,0
+1796210400466,881,1. Головна сторінка (Львівська політехніка),200,OK,Thread Group 1-3,text,true,,30767,537,4,4,https://lpnu.ua/lvivska-politekhnika,881,0,0
+1796210400466,881,Transaction Controller,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-3,,true,,30767,537,4,4,null,881,1,0
+1796210401348,172,2. Перехід на сторінку інституту (ІМФН),200,OK,Thread Group 1-3,text,true,,32891,503,4,4,https://lpnu.ua/imfn,171,0,0
+1796210401348,172,Transaction Controller,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-3,,true,,32891,503,4,4,null,171,0,0
+1796210400476,1052,3. Перехід у розділ «Освітні програми»,200,OK,Thread Group 1-2,text,true,,28792,510,4,4,https://lpnu.ua/osvita/pro-osvitni-programy,1051,0,0
+1796210400475,1052,Transaction Controller,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-2,,true,,28792,510,4,4,null,1051,1,0
+1796210400568,989,2. Перехід на сторінку інституту (ІМФН),200,OK,Thread Group 1-4,text,true,,32894,503,4,4,https://lpnu.ua/imfn,987,0,0
+1796210400568,989,Transaction Controller,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-4,,true,,32894,503,4,4,null,987,1,0
+1796210401558,72,3. Перехід у розділ «Освітні програми»,200,OK,Thread Group 1-4,text,true,,28793,510,4,4,https://lpnu.ua/osvita/pro-osvitni-programy,70,0,0
+1796210401558,72,Transaction Controller,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-4,,true,,28793,510,4,4,null,70,0,0
+1796210401520,929,3. Перехід у розділ «Освітні програми»,200,OK,Thread Group 1-3,text,true,,28786,510,4,4,https://lpnu.ua/osvita/pro-osvitni-programy,929,0,0
+1796210401520,929,Transaction Controller,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-3,,true,,28786,510,4,4,null,929,1,0
+1796210401528,933,4. Вибір першого (бакалаврського) рівня вищої освіти,200,OK,Thread Group 1-2,text,true,,55663,563,4,4,https://lpnu.ua/osvita/pro-osvitni-programy/pershyi-riven-vyshchoi-osvity,931,0,0
+1796210401528,933,Transaction Controller,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-2,,true,,55663,563,4,4,null,931,0,0
+1796210402450,222,4. Вибір першого (бакалаврського) рівня вищої освіти,200,OK,Thread Group 1-3,text,true,,55717,563,4,4,https://lpnu.ua/osvita/pro-osvitni-programy/pershyi-riven-vyshchoi-osvity,218,0,0
+1796210402450,222,Transaction Controller,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-3,,true,,55717,563,4,4,null,218,0,0
+1796210401630,1081,4. Вибір першого (бакалаврського) рівня вищої освіти,200,OK,Thread Group 1-4,text,true,,55666,563,4,4,https://lpnu.ua/osvita/pro-osvitni-programy/pershyi-riven-vyshchoi-osvity,1079,0,0
+1796210401630,1081,Transaction Controller,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-4,,true,,55666,563,4,4,null,1079,0,0
+1796210402711,353,5. Перехід у розділ «Наука»,200,OK,Thread Group 1-4,text,true,,30923,541,4,4,https://lpnu.ua/nauka,351,0,0
+1796210402711,353,Transaction Controller,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-4,,true,,30923,541,4,4,null,351,0,0
+1796210402673,849,5. Перехід у розділ «Наука»,200,OK,Thread Group 1-3,text,true,,30925,541,4,4,https://lpnu.ua/nauka,849,0,0
+1796210402673,849,Transaction Controller,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-3,,true,,30925,541,4,4,null,849,1,0
+1796210403064,475,6. Відкриття сторінки «Наука у Львівській політехніці»,200,OK,Thread Group 1-4,text,true,,30276,520,4,4,https://lpnu.ua/nauka/nauka-u-lvivskii-politekhnitsi,475,0,0
+1796210403064,475,Transaction Controller,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-4,,true,,30276,520,4,4,null,475,0,0
+1796210403522,71,6. Відкриття сторінки «Наука у Львівській політехніці»,200,OK,Thread Group 1-3,text,true,,30282,520,4,4,https://lpnu.ua/nauka/nauka-u-lvivskii-politekhnitsi,70,0,0
+1796210403522,71,Transaction Controller,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-3,,true,,30282,520,4,4,null,70,0,0
+1796210402461,2109,5. Перехід у розділ «Наука»,200,OK,Thread Group 1-2,text,true,,30923,541,4,4,https://lpnu.ua/nauka,2108,0,0
+1796210402461,2109,Transaction Controller,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-2,,true,,30923,541,4,4,null,2108,0,0
+1796210404569,1669,6. Відкриття сторінки «Наука у Львівській політехніці»,200,OK,Thread Group 1-2,text,true,,30275,520,4,4,https://lpnu.ua/nauka/nauka-u-lvivskii-politekhnitsi,1667,0,0
+1796210404569,1669,Transaction Controller,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-2,,true,,30275,520,4,4,null,1667,0,0
+1796210400496,10003,HTTP Request,Non HTTP response code: java.net.NoRouteToHostException,Non HTTP response message: No route to host,Thread Group 1-1,text,false,,2427,0,4,4,https://lpnu.ua:8888/,0,0,10003
+1796210410499,448,1. Головна сторінка (Львівська політехніка),200,OK,Thread Group 1-1,text,true,,30770,537,4,4,https://lpnu.ua/lvivska-politekhnika,447,0,0
+1796210410498,448,Transaction Controller,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,30770,537,4,4,null,447,1,0
+1796210410947,104,2. Перехід на сторінку інституту (ІМФН),200,OK,Thread Group 1-1,text,true,,32900,503,4,4,https://lpnu.ua/imfn,101,0,0
+1796210410947,104,Transaction Controller,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,32900,503,4,4,null,101,0,0
+1796210411051,920,3. Перехід у розділ «Освітні програми»,200,OK,Thread Group 1-1,text,true,,28793,510,4,4,https://lpnu.ua/osvita/pro-osvitni-programy,920,0,0
+1796210411051,920,Transaction Controller,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,28793,510,4,4,null,920,0,0
+1796210411971,135,4. Вибір першого (бакалаврського) рівня вищої освіти,200,OK,Thread Group 1-1,text,true,,55739,563,4,4,https://lpnu.ua/osvita/pro-osvitni-programy/pershyi-riven-vyshchoi-osvity,125,0,0
+1796210411971,135,Transaction Controller,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,55739,563,4,4,null,125,0,0
+1796210412106,1299,5. Перехід у розділ «Наука»,200,OK,Thread Group 1-1,text,true,,30924,541,4,4,https://lpnu.ua/nauka,1299,0,0
+1796210412106,1299,Transaction Controller,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,30924,541,4,4,null,1299,1,0
+1796210403539,10004,HTTP Request,Non HTTP response code: java.net.NoRouteToHostException,Non HTTP response message: No route to host,Thread Group 1-4,text,false,,2427,0,4,4,https://lpnu.ua:8888/,0,0,10004
+1796210403593,10003,HTTP Request,Non HTTP response code: java.net.NoRouteToHostException,Non HTTP response message: No route to host,Thread Group 1-3,text,false,,2427,0,4,4,https://lpnu.ua:8888/,0,0,10003
+1796210413406,1125,6. Відкриття сторінки «Наука у Львівській політехніці»,200,OK,Thread Group 1-1,text,true,,30275,520,4,4,https://lpnu.ua/nauka/nauka-u-lvivskii-politekhnitsi,1124,0,0
+1796210413406,1125,Transaction Controller,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,30275,520,4,4,null,1124,0,0
+1796210413597,936,1. Головна сторінка (Львівська політехніка),200,OK,Thread Group 1-3,text,true,,30768,537,4,4,https://lpnu.ua/lvivska-politekhnika,933,0,0
+1796210413597,936,Transaction Controller,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-3,,true,,30768,537,4,4,null,933,0,0
+1796210413544,1725,1. Головна сторінка (Львівська політехніка),200,OK,Thread Group 1-4,text,true,,30770,537,4,4,https://lpnu.ua/lvivska-politekhnika,1725,0,0
+1796210413543,1725,Transaction Controller,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-4,,true,,30770,537,4,4,null,1725,1,0
+1796210414533,1016,2. Перехід на сторінку інституту (ІМФН),200,OK,Thread Group 1-3,text,true,,32892,503,4,4,https://lpnu.ua/imfn,1015,0,0
+1796210414533,1016,Transaction Controller,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-3,,true,,32892,503,4,4,null,1015,0,0
+1796210415270,695,2. Перехід на сторінку інституту (ІМФН),200,OK,Thread Group 1-4,text,true,,32894,503,4,4,https://lpnu.ua/imfn,693,0,0
+1796210415269,695,Transaction Controller,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-4,,true,,32894,503,4,4,null,693,1,0
+1796210415549,484,3. Перехід у розділ «Освітні програми»,200,OK,Thread Group 1-3,text,true,,28793,510,4,4,https://lpnu.ua/osvita/pro-osvitni-programy,482,0,0
+1796210415549,484,Transaction Controller,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-3,,true,,28793,510,4,4,null,482,0,0
+1796210406238,10004,HTTP Request,Non HTTP response code: java.net.NoRouteToHostException,Non HTTP response message: No route to host,Thread Group 1-2,text,false,,2427,0,4,4,https://lpnu.ua:8888/,0,0,10004
+1796210415966,605,3. Перехід у розділ «Освітні програми»,200,OK,Thread Group 1-4,text,true,,28792,510,4,4,https://lpnu.ua/osvita/pro-osvitni-programy,605,0,0
+1796210415965,605,Transaction Controller,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-4,,true,,28792,510,4,4,null,605,1,0
+1796210416033,1264,4. Вибір першого (бакалаврського) рівня вищої освіти,200,OK,Thread Group 1-3,text,true,,55667,563,4,4,https://lpnu.ua/osvita/pro-osvitni-programy/pershyi-riven-vyshchoi-osvity,1261,0,0
+1796210416033,1264,Transaction Controller,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-3,,true,,55667,563,4,4,null,1261,0,0
+1796210416572,819,4. Вибір першого (бакалаврського) рівня вищої освіти,200,OK,Thread Group 1-4,text,true,,55666,563,4,4,https://lpnu.ua/osvita/pro-osvitni-programy/pershyi-riven-vyshchoi-osvity,818,0,0
+1796210416571,819,Transaction Controller,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-4,,true,,55666,563,4,4,null,818,2,0
+1796210417297,818,5. Перехід у розділ «Наука»,200,OK,Thread Group 1-3,text,true,,30931,541,4,4,https://lpnu.ua/nauka,815,0,0
+1796210417297,818,Transaction Controller,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-3,,true,,30931,541,4,4,null,815,0,0
+1796210416242,1875,1. Головна сторінка (Львівська політехніка),200,OK,Thread Group 1-2,text,true,,30771,537,4,4,https://lpnu.ua/lvivska-politekhnika,1872,0,0
+1796210416242,1875,Transaction Controller,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-2,,true,,30771,537,4,4,null,1872,0,0
+1796210417392,844,5. Перехід у розділ «Наука»,200,OK,Thread Group 1-4,text,true,,30924,541,4,4,https://lpnu.ua/nauka,725,0,0
+1796210417392,844,Transaction Controller,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-4,,true,,30924,541,4,4,null,725,0,0
+1796210418117,713,2. Перехід на сторінку інституту (ІМФН),200,OK,Thread Group 1-2,text,true,,32899,503,4,4,https://lpnu.ua/imfn,711,0,0
+1796210418117,713,Transaction Controller,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-2,,true,,32899,503,4,4,null,711,1,0
+1796210418236,597,6. Відкриття сторінки «Наука у Львівській політехніці»,200,OK,Thread Group 1-4,text,true,,30270,520,4,4,https://lpnu.ua/nauka/nauka-u-lvivskii-politekhnitsi,596,0,0
+1796210418236,597,Transaction Controller,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-4,,true,,30270,520,4,4,null,596,0,0
+1796210418115,926,6. Відкриття сторінки «Наука у Львівській політехніці»,200,OK,Thread Group 1-3,text,true,,30272,520,4,4,https://lpnu.ua/nauka/nauka-u-lvivskii-politekhnitsi,718,0,0
+1796210418115,926,Transaction Controller,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-3,,true,,30272,520,4,4,null,718,0,0
+1796210418831,743,3. Перехід у розділ «Освітні програми»,200,OK,Thread Group 1-2,text,true,,28787,510,4,4,https://lpnu.ua/osvita/pro-osvitni-programy,742,0,0
+1796210418831,743,Transaction Controller,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-2,,true,,28787,510,4,4,null,742,0,0
+1796210419574,999,4. Вибір першого (бакалаврського) рівня вищої освіти,200,OK,Thread Group 1-2,text,true,,55663,563,4,4,https://lpnu.ua/osvita/pro-osvitni-programy/pershyi-riven-vyshchoi-osvity,993,0,0
+1796210419574,999,Transaction Controller,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-2,,true,,55663,563,4,4,null,993,0,0
+1796210420573,621,5. Перехід у розділ «Наука»,200,OK,Thread Group 1-2,text,true,,30924,541,4,4,https://lpnu.ua/nauka,619,0,0
+1796210420573,621,Transaction Controller,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-2,,true,,30924,541,4,4,null,619,0,0
+1796210421194,1120,6. Відкриття сторінки «Наука у Львівській політехніці»,200,OK,Thread Group 1-2,text,true,,30271,520,4,4,https://lpnu.ua/nauka/nauka-u-lvivskii-politekhnitsi,1120,0,0
+1796210421194,1120,Transaction Controller,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-2,,true,,30271,520,4,4,null,1120,0,0
+1796210414531,10004,HTTP Request,Non HTTP response code: java.net.NoRouteToHostException,Non HTTP response message: No route to host,Thread Group 1-1,text,false,,2427,0,4,4,https://lpnu.ua:8888/,0,0,10004
+1796210424535,750,1. Головна сторінка (Львівська політехніка),200,OK,Thread Group 1-1,text,true,,30770,537,4,4,https://lpnu.ua/lvivska-politekhnika,749,0,0
+1796210424535,750,Transaction Controller,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,30770,537,4,4,null,749,0,0
+1796210425285,1001,2. Перехід на сторінку інституту (ІМФН),200,OK,Thread Group 1-1,text,true,,32899,503,4,4,https://lpnu.ua/imfn,999,0,0
+1796210425285,1001,Transaction Controller,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,32899,503,4,4,null,999,0,0
+1796210426286,803,3. Перехід у розділ «Освітні програми»,200,OK,Thread Group 1-1,text,true,,28785,510,4,4,https://lpnu.ua/osvita/pro-osvitni-programy,801,0,0
+1796210426286,803,Transaction Controller,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,28785,510,4,4,null,801,0,0
+1796210427089,755,4. Вибір першого (бакалаврського) рівня вищої освіти,200,OK,Thread Group 1-1,text,true,,55665,563,4,4,https://lpnu.ua/osvita/pro-osvitni-programy/pershyi-riven-vyshchoi-osvity,753,0,0
+1796210427089,755,Transaction Controller,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,55665,563,4,4,null,753,0,0
+1796210418834,10003,HTTP Request,Non HTTP response code: java.net.NoRouteToHostException,Non HTTP response message: No route to host,Thread Group 1-4,text,false,,2427,0,4,4,https://lpnu.ua:8888/,0,0,10003
+1796210419041,10003,HTTP Request,Non HTTP response code: java.net.NoRouteToHostException,Non HTTP response message: No route to host,Thread Group 1-3,text,false,,2427,0,4,4,https://lpnu.ua:8888/,0,0,10003
+1796210428837,934,1. Головна сторінка (Львівська політехніка),200,OK,Thread Group 1-4,text,true,,30768,537,4,4,https://lpnu.ua/lvivska-politekhnika,933,0,0
+1796210428837,934,Transaction Controller,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-4,,true,,30768,537,4,4,null,933,0,0
+1796210427845,2826,5. Перехід у розділ «Наука»,200,OK,Thread Group 1-1,text,true,,30926,541,4,4,https://lpnu.ua/nauka,2824,0,0
+1796210427844,2826,Transaction Controller,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,30926,541,4,4,null,2824,2,0
+1796210429771,1347,2. Перехід на сторінку інституту (ІМФН),200,OK,Thread Group 1-4,text,true,,32895,503,4,4,https://lpnu.ua/imfn,1344,0,0
+1796210429771,1347,Transaction Controller,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-4,,true,,32895,503,4,4,null,1344,1,0
+1796210429045,2449,1. Головна сторінка (Львівська політехніка),200,OK,Thread Group 1-3,text,true,,30767,537,4,4,https://lpnu.ua/lvivska-politekhnika,2446,0,0
+1796210429045,2449,Transaction Controller,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-3,,true,,30767,537,4,4,null,2446,0,0
+1796210422315,10003,HTTP Request,Non HTTP response code: java.net.NoRouteToHostException,Non HTTP response message: No route to host,Thread Group 1-2,text,false,,2427,0,4,4,https://lpnu.ua:8888/,0,0,10003
+1796210430672,2189,6. Відкриття сторінки «Наука у Львівській політехніці»,200,OK,Thread Group 1-1,text,true,,30276,520,4,4,https://lpnu.ua/nauka/nauka-u-lvivskii-politekhnitsi,2188,0,0
+1796210430672,2189,Transaction Controller,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,30276,520,4,4,null,2188,0,0
+1796210431119,1743,3. Перехід у розділ «Освітні програми»,200,OK,Thread Group 1-4,text,true,,28792,510,4,4,https://lpnu.ua/osvita/pro-osvitni-programy,1742,0,0
+1796210431119,1743,Transaction Controller,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-4,,true,,28792,510,4,4,null,1742,0,0
+1796210431494,1387,2. Перехід на сторінку інституту (ІМФН),200,OK,Thread Group 1-3,text,true,,32895,503,4,4,https://lpnu.ua/imfn,1384,0,0
+1796210431494,1387,Transaction Controller,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-3,,true,,32895,503,4,4,null,1384,0,0
+1796210432862,865,4. Вибір першого (бакалаврського) рівня вищої освіти,200,OK,Thread Group 1-4,text,true,,55672,563,4,4,https://lpnu.ua/osvita/pro-osvitni-programy/pershyi-riven-vyshchoi-osvity,863,0,0
+1796210432862,865,Transaction Controller,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-4,,true,,55672,563,4,4,null,863,0,0
+1796210432881,865,3. Перехід у розділ «Освітні програми»,200,OK,Thread Group 1-3,text,true,,28792,510,4,4,https://lpnu.ua/osvita/pro-osvitni-programy,864,0,0
+1796210432881,865,Transaction Controller,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-3,,true,,28792,510,4,4,null,864,0,0
+1796210432318,1873,1. Головна сторінка (Львівська політехніка),200,OK,Thread Group 1-2,text,true,,30770,537,4,4,https://lpnu.ua/lvivska-politekhnika,1872,0,0
+1796210432318,1873,Transaction Controller,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-2,,true,,30770,537,4,4,null,1872,1,0
+1796210433746,448,4. Вибір першого (бакалаврського) рівня вищої освіти,200,OK,Thread Group 1-3,text,true,,55664,563,4,4,https://lpnu.ua/osvita/pro-osvitni-programy/pershyi-riven-vyshchoi-osvity,445,0,0
+1796210433746,448,Transaction Controller,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-3,,true,,55664,563,4,4,null,445,0,0
+1796210433727,873,5. Перехід у розділ «Наука»,200,OK,Thread Group 1-4,text,true,,30926,541,4,4,https://lpnu.ua/nauka,873,0,0
+1796210433727,873,Transaction Controller,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-4,,true,,30926,541,4,4,null,873,0,0
+1796210434195,409,5. Перехід у розділ «Наука»,200,OK,Thread Group 1-3,text,true,,30925,541,4,4,https://lpnu.ua/nauka,406,0,0
+1796210434194,409,Transaction Controller,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-3,,true,,30925,541,4,4,null,406,1,0
+1796210434604,714,6. Відкриття сторінки «Наука у Львівській політехніці»,200,OK,Thread Group 1-3,text,true,,30281,520,4,4,https://lpnu.ua/nauka/nauka-u-lvivskii-politekhnitsi,714,0,0
+1796210434604,714,Transaction Controller,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-3,,true,,30281,520,4,4,null,714,1,0
+1796210434192,2110,2. Перехід на сторінку інституту (ІМФН),200,OK,Thread Group 1-2,text,true,,32892,503,4,4,https://lpnu.ua/imfn,2109,0,0
+1796210434192,2110,Transaction Controller,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-2,,true,,32892,503,4,4,null,2109,0,0
+1796210434601,1809,6. Відкриття сторінки «Наука у Львівській політехніці»,200,OK,Thread Group 1-4,text,true,,30282,520,4,4,https://lpnu.ua/nauka/nauka-u-lvivskii-politekhnitsi,1808,0,0
+1796210434600,1809,Transaction Controller,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-4,,true,,30282,520,4,4,null,1808,1,0
+1796210436302,852,3. Перехід у розділ «Освітні програми»,200,OK,Thread Group 1-2,text,true,,28792,510,4,4,https://lpnu.ua/osvita/pro-osvitni-programy,851,0,0
+1796210436302,852,Transaction Controller,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-2,,true,,28792,510,4,4,null,851,0,0
+1796210437154,829,4. Вибір першого (бакалаврського) рівня вищої освіти,200,OK,Thread Group 1-2,text,true,,55663,563,4,4,https://lpnu.ua/osvita/pro-osvitni-programy/pershyi-riven-vyshchoi-osvity,825,0,0
+1796210437154,829,Transaction Controller,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-2,,true,,55663,563,4,4,null,825,0,0
+1796210437983,709,5. Перехід у розділ «Наука»,200,OK,Thread Group 1-2,text,true,,30932,541,4,4,https://lpnu.ua/nauka,705,0,0
+1796210437983,709,Transaction Controller,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-2,,true,,30932,541,4,4,null,705,0,0
+1796210438692,1033,6. Відкриття сторінки «Наука у Львівській політехніці»,200,OK,Thread Group 1-2,text,true,,30273,520,4,4,https://lpnu.ua/nauka/nauka-u-lvivskii-politekhnitsi,1031,0,0
+1796210438692,1033,Transaction Controller,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-2,,true,,30273,520,4,4,null,1031,0,0
+1796210432862,10003,HTTP Request,Non HTTP response code: java.net.NoRouteToHostException,Non HTTP response message: No route to host,Thread Group 1-1,text,false,,2427,0,4,4,https://lpnu.ua:8888/,0,0,10003
+1796210442866,496,1. Головна сторінка (Львівська політехніка),200,OK,Thread Group 1-1,text,true,,30771,537,4,4,https://lpnu.ua/lvivska-politekhnika,494,0,0
+1796210442865,496,Transaction Controller,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,30771,537,4,4,null,494,1,0
+1796210443362,659,2. Перехід на сторінку інституту (ІМФН),200,OK,Thread Group 1-1,text,true,,32894,503,4,4,https://lpnu.ua/imfn,659,0,0
+1796210443362,659,Transaction Controller,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,32894,503,4,4,null,659,0,0
+1796210444021,324,3. Перехід у розділ «Освітні програми»,200,OK,Thread Group 1-1,text,true,,28791,510,4,4,https://lpnu.ua/osvita/pro-osvitni-programy,319,0,36
+1796210444021,324,Transaction Controller,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,28791,510,4,4,null,319,0,36
+1796210435319,10004,HTTP Request,Non HTTP response code: java.net.NoRouteToHostException,Non HTTP response message: No route to host,Thread Group 1-3,text,false,,2427,0,4,4,https://lpnu.ua:8888/,0,0,10004
+1796210444346,1393,4. Вибір першого (бакалаврського) рівня вищої освіти,200,OK,Thread Group 1-1,text,true,,55663,563,4,4,https://lpnu.ua/osvita/pro-osvitni-programy/pershyi-riven-vyshchoi-osvity,1389,0,0
+1796210444345,1393,Transaction Controller,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,55663,563,4,4,null,1389,1,0
+1796210445323,649,1. Головна сторінка (Львівська політехніка),200,OK,Thread Group 1-3,text,true,,30767,537,4,4,https://lpnu.ua/lvivska-politekhnika,648,0,0
+1796210445323,649,Transaction Controller,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-3,,true,,30767,537,4,4,null,648,0,0
+1796210445739,324,5. Перехід у розділ «Наука»,200,OK,Thread Group 1-1,text,true,,30926,541,4,4,https://lpnu.ua/nauka,323,0,0
+1796210445739,324,Transaction Controller,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,30926,541,4,4,null,323,0,0
+1796210445972,121,2. Перехід на сторінку інституту (ІМФН),200,OK,Thread Group 1-3,text,true,,32890,503,4,4,https://lpnu.ua/imfn,118,0,40
+1796210445972,121,Transaction Controller,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-3,,true,,32890,503,4,4,null,118,0,40
+1796210436410,10004,HTTP Request,Non HTTP response code: java.net.NoRouteToHostException,Non HTTP response message: No route to host,Thread Group 1-4,text,false,,2427,0,4,4,https://lpnu.ua:8888/,0,0,10004
+1796210446414,67,1. Головна сторінка (Львівська політехніка),200,OK,Thread Group 1-4,text,true,,30768,537,4,4,https://lpnu.ua/lvivska-politekhnika,66,0,0
+1796210446414,67,Transaction Controller,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-4,,true,,30768,537,4,4,null,66,0,0
+1796210446481,66,2. Перехід на сторінку інституту (ІМФН),200,OK,Thread Group 1-4,text,true,,32891,503,4,4,https://lpnu.ua/imfn,63,0,0
+1796210446481,66,Transaction Controller,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-4,,true,,32891,503,4,4,null,63,0,0
+1796210446063,748,6. Відкриття сторінки «Наука у Львівській політехніці»,200,OK,Thread Group 1-1,text,true,,30276,520,4,4,https://lpnu.ua/nauka/nauka-u-lvivskii-politekhnitsi,746,0,0
+1796210446063,748,Transaction Controller,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,30276,520,4,4,null,746,1,0
+1796210446093,1135,3. Перехід у розділ «Освітні програми»,200,OK,Thread Group 1-3,text,true,,28792,510,3,3,https://lpnu.ua/osvita/pro-osvitni-programy,1129,0,0
+1796210446093,1135,Transaction Controller,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-3,,true,,28792,510,3,3,null,1129,0,0
+1796210447228,287,4. Вибір першого (бакалаврського) рівня вищої освіти,200,OK,Thread Group 1-3,text,true,,55659,563,3,3,https://lpnu.ua/osvita/pro-osvitni-programy/pershyi-riven-vyshchoi-osvity,286,0,0
+1796210447228,287,Transaction Controller,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-3,,true,,55659,563,3,3,null,286,1,0
+1796210446547,994,3. Перехід у розділ «Освітні програми»,200,OK,Thread Group 1-4,text,true,,28789,510,3,3,https://lpnu.ua/osvita/pro-osvitni-programy,993,0,0
+1796210446547,994,Transaction Controller,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-4,,true,,28789,510,3,3,null,993,0,0
+1796210447541,428,4. Вибір першого (бакалаврського) рівня вищої освіти,200,OK,Thread Group 1-4,text,true,,55660,563,3,3,https://lpnu.ua/osvita/pro-osvitni-programy/pershyi-riven-vyshchoi-osvity,423,0,34
+1796210447541,428,Transaction Controller,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-4,,true,,55660,563,3,3,null,423,0,34
+1796210447969,71,5. Перехід у розділ «Наука»,200,OK,Thread Group 1-4,text,true,,30922,541,3,3,https://lpnu.ua/nauka,70,0,0
+1796210447969,71,Transaction Controller,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-4,,true,,30922,541,3,3,null,70,0,0
+1796210447516,567,5. Перехід у розділ «Наука»,200,OK,Thread Group 1-3,text,true,,30924,541,3,3,https://lpnu.ua/nauka,566,0,0
+1796210447516,567,Transaction Controller,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-3,,true,,30924,541,3,3,null,566,0,0
+1796210448040,1526,6. Відкриття сторінки «Наука у Львівській політехніці»,200,OK,Thread Group 1-4,text,true,,30278,520,3,3,https://lpnu.ua/nauka/nauka-u-lvivskii-politekhnitsi,1524,0,0
+1796210448040,1526,Transaction Controller,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-4,,true,,30278,520,3,3,null,1524,0,0
+1796210439725,10002,HTTP Request,Non HTTP response code: java.net.NoRouteToHostException,Non HTTP response message: No route to host,Thread Group 1-2,text,false,,2427,0,2,2,https://lpnu.ua:8888/,0,0,10002
+1796210448083,2122,6. Відкриття сторінки «Наука у Львівській політехніці»,200,OK,Thread Group 1-3,text,true,,30276,520,2,2,https://lpnu.ua/nauka/nauka-u-lvivskii-politekhnitsi,2120,0,0
+1796210448083,2122,Transaction Controller,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-3,,true,,30276,520,2,2,null,2120,0,0
+1796210449728,1571,1. Головна сторінка (Львівська політехніка),200,OK,Thread Group 1-2,text,true,,30768,537,1,1,https://lpnu.ua/lvivska-politekhnika,1568,0,40
+1796210449728,1571,Transaction Controller,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-2,,true,,30768,537,1,1,null,1568,0,40
+1796210451299,979,2. Перехід на сторінку інституту (ІМФН),200,OK,Thread Group 1-2,text,true,,32893,503,1,1,https://lpnu.ua/imfn,977,0,0
+1796210451299,979,Transaction Controller,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-2,,true,,32893,503,1,1,null,977,0,0
+1796210452278,1683,3. Перехід у розділ «Освітні програми»,200,OK,Thread Group 1-2,text,true,,28793,510,1,1,https://lpnu.ua/osvita/pro-osvitni-programy,1673,0,0
+1796210452278,1683,Transaction Controller,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-2,,true,,28793,510,1,1,null,1673,1,0
+1796210453962,1632,4. Вибір першого (бакалаврського) рівня вищої освіти,200,OK,Thread Group 1-2,text,true,,55663,563,1,1,https://lpnu.ua/osvita/pro-osvitni-programy/pershyi-riven-vyshchoi-osvity,1631,0,0
+1796210453962,1632,Transaction Controller,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-2,,true,,55663,563,1,1,null,1631,1,0
+1796210455595,1126,5. Перехід у розділ «Наука»,200,OK,Thread Group 1-2,text,true,,30933,541,1,1,https://lpnu.ua/nauka,1124,0,0
+1796210455595,1126,Transaction Controller,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-2,,true,,30933,541,1,1,null,1124,0,0
+1796210456721,607,6. Відкриття сторінки «Наука у Львівській політехніці»,200,OK,Thread Group 1-2,text,true,,30271,520,1,1,https://lpnu.ua/nauka/nauka-u-lvivskii-politekhnitsi,604,0,0
+1796210456721,607,Transaction Controller,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-2,,true,,30271,520,1,1,null,604,0,0
